@@ -1,0 +1,16 @@
+[package]
+name = "AptoPay"
+version = "1.0.0"
+authors = ["AptoPay Team"]
+
+[addresses]
+aptopay = "0xCAFE"
+aptos_framework = "0x1"
+aptos_std = "0x1"
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "mainnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
